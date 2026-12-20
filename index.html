@@ -5,17 +5,17 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Illescas Run Club</title>
   <meta name="description" content="Run club en Illescas. Todos los ritmos, nadie se queda atrás">
-  <meta name="theme-color" content="#0A0A0A">
+  <meta name="theme-color" content="#ECEAE4">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Anybody:ital,wdth,wght@0,50..150,100..900;1,50..150,100..900&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="estilos.css">
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%23C8FF2E'/><text x='32' y='43' text-anchor='middle' font-family='Arial Black,sans-serif' font-weight='900' font-size='26' fill='%230A0A0A'>IRC</text></svg>">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%231F3BFF'/><text x='32' y='42' text-anchor='middle' font-family='Arial Black,sans-serif' font-weight='900' font-size='24' fill='%23ECEAE4'>IRC</text></svg>">
 </head>
 <body>
 
   <header class="cabecera">
-    <a class="marca" href="#"><span class="logo">IRC</span> Illescas Run Club</a>
+    <a class="marca" href="#"><span class="logo">IRC</span><span class="marca-texto">Illescas Run Club</span></a>
     <nav>
       <a href="#quedadas">Quedadas</a>
       <a href="#ritmos">Ritmos</a>
@@ -26,7 +26,6 @@
   <main>
 
     <section class="portada">
-      <div class="brillo" aria-hidden="true"></div>
       <svg class="pista" viewBox="0 0 1000 560" aria-hidden="true">
         <rect x="20"  y="20"  width="960" height="520" rx="260" />
         <rect x="60"  y="60"  width="880" height="440" rx="220" />
@@ -38,53 +37,74 @@
       <div class="datos-portada">
         <span>40.12°N 3.85°W</span>
         <span>Est. 2026</span>
-        <span class="crono" id="crono">00:00:00</span>
+        <span class="crono"><i></i><span id="crono">00:00:00</span></span>
       </div>
 
       <h1>
         <span class="linea">Illescas</span>
-        <span class="linea fina-lima">Run Club</span>
+        <span class="linea fina">Run Club</span>
       </h1>
 
       <div class="portada-pie">
-        <p>Corremos juntos. Todos los ritmos, nadie se queda atrás</p>
-        <a class="boton" href="#unete">Corre con nosotros <span aria-hidden="true">→</span></a>
+        <p>Corremos juntos por Illescas. Todos los ritmos, nadie se queda atrás</p>
+        <a class="boton" href="#quedadas">Ver quedadas <span aria-hidden="true">→</span></a>
       </div>
     </section>
 
     <div class="cinta" aria-hidden="true">
       <div class="cinta-texto">
-        <span>Todos los ritmos</span><i>✕</i><span class="fina">Nadie se queda atrás</span><i>✕</i><span>Café al final</span><i>✕</i>
-        <span>Todos los ritmos</span><i>✕</i><span class="fina">Nadie se queda atrás</span><i>✕</i><span>Café al final</span><i>✕</i>
+        <span>Todos los ritmos</span><i>✳</i><span class="fina">Nadie se queda atrás</span><i>✳</i><span>Café al final</span><i>✳</i>
+        <span>Todos los ritmos</span><i>✳</i><span class="fina">Nadie se queda atrás</span><i>✳</i><span>Café al final</span><i>✳</i>
       </div>
     </div>
 
     <section id="quedadas" class="quedadas">
       <div class="titulo-seccion">
-        <span class="num">[01]</span>
+        <span class="num">01</span>
         <h2>Queda<span class="fina">das</span></h2>
+        <p class="subtitulo">Tres salidas a la semana. Ponte el dorsal</p>
       </div>
 
-      <div class="tablero">
-        <div class="fila cabeza-tablero">
-          <span>Día</span><span>Hora</span><span>Sesión</span><span>Distancia</span>
-        </div>
-        <div class="fila">
-          <span class="dia">Mar</span><span class="hora">19:30</span><span class="sesion">Rodaje suave</span><span class="dist">5–6 km</span>
-        </div>
-        <div class="fila">
-          <span class="dia">Jue</span><span class="hora">19:30</span><span class="sesion">Series</span><span class="dist">6 km</span>
-        </div>
-        <div class="fila fila-top">
-          <span class="dia">Dom</span><span class="hora">09:00</span><span class="sesion">Tirada larga + café</span><span class="dist">8–12 km</span>
-        </div>
+      <div class="dorsales">
+        <article class="dorsal">
+          <div class="dorsal-banda"><span>IRC</span><span>Nº 01</span></div>
+          <div class="dorsal-cuerpo">
+            <p class="dorsal-dia">Martes</p>
+            <p class="dorsal-hora">19:30</p>
+            <p class="dorsal-sesion">Rodaje suave</p>
+            <p class="dorsal-dist">5–6 km · ritmo de charla</p>
+          </div>
+          <div class="dorsal-chip" aria-hidden="true"></div>
+        </article>
+
+        <article class="dorsal">
+          <div class="dorsal-banda"><span>IRC</span><span>Nº 02</span></div>
+          <div class="dorsal-cuerpo">
+            <p class="dorsal-dia">Jueves</p>
+            <p class="dorsal-hora">19:30</p>
+            <p class="dorsal-sesion">Series</p>
+            <p class="dorsal-dist">6 km · cada uno a su ritmo</p>
+          </div>
+          <div class="dorsal-chip" aria-hidden="true"></div>
+        </article>
+
+        <article class="dorsal dorsal-azul">
+          <div class="dorsal-banda"><span>IRC</span><span>Nº 03</span></div>
+          <div class="dorsal-cuerpo">
+            <p class="dorsal-dia">Domingo</p>
+            <p class="dorsal-hora">09:00</p>
+            <p class="dorsal-sesion">Tirada larga</p>
+            <p class="dorsal-dist">8–12 km · y café</p>
+          </div>
+          <div class="dorsal-chip" aria-hidden="true"></div>
+        </article>
       </div>
       <p class="nota">Punto de salida, muy pronto</p>
     </section>
 
     <section id="ritmos" class="ritmos">
       <div class="titulo-seccion">
-        <span class="num">[02]</span>
+        <span class="num">02</span>
         <h2>Elige tu <span class="fina">grupo</span></h2>
       </div>
 
@@ -101,7 +121,7 @@
           <p class="desc">Ritmo alegre para los que ya corren a menudo</p>
           <div class="intensidad" aria-label="Intensidad 2 de 3"><i class="on"></i><i class="on"></i><i></i></div>
         </article>
-        <article class="grupo grupo-lima">
+        <article class="grupo grupo-oscuro">
           <span class="etiqueta">Grupo C</span>
           <p class="ritmo">4:45<small>/km</small></p>
           <p class="desc">Para los que vienen a apretar</p>
@@ -110,29 +130,15 @@
       </div>
     </section>
 
-    <section class="claves">
-      <ul class="lista-claves">
-        <li class="clave">
-          <span class="num">01</span>
-          <h3>Gratis y sin apuntarse</h3>
-          <span class="dato">0 €</span>
-        </li>
-        <li class="clave">
-          <span class="num">02</span>
-          <h3>Todos acabamos juntos</h3>
-          <span class="dato">Nadie atrás</span>
-        </li>
-        <li class="clave">
-          <span class="num">03</span>
-          <h3>Café al terminar</h3>
-          <span class="dato">Obligatorio</span>
-        </li>
-      </ul>
+    <section class="manifiesto">
+      <p>
+        <b>Sin cuotas</b> ni inscripciones, salimos juntos, <b>volvemos juntos</b>
+        y acabamos <b>con un café</b>
+      </p>
     </section>
 
     <section id="unete" class="unete">
-      <div class="brillo brillo-final" aria-hidden="true"></div>
-      <p class="num">[03]</p>
+      <p class="num">03</p>
       <h2>¿Corres<br><span class="fina">el</span> domingo?</h2>
       <a class="boton boton-grande" href="#quedadas">Mira las quedadas <span aria-hidden="true">→</span></a>
     </section>
@@ -159,7 +165,7 @@
     const io = new IntersectionObserver(es => es.forEach(e => {
       if (e.isIntersecting) { e.target.classList.add('visible'); io.unobserve(e.target); }
     }), { threshold: .15 });
-    document.querySelectorAll('.titulo-seccion, .fila, .grupo, .clave, .unete h2').forEach(el => {
+    document.querySelectorAll('.titulo-seccion, .dorsal, .grupo, .manifiesto p, .unete h2').forEach(el => {
       el.classList.add('revelar'); io.observe(el);
     });
   </script>
