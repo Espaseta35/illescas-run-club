@@ -1,30 +1,49 @@
 # Instagram
 
-Usuario: @illescasrunclub (comprobar que está libre)
-Nombre: Illescas Run Club
-Foto de perfil: perfil.png (la i con el punto azul)
-Logotipo: logo-tinta.png y logo-papel.png · Símbolo: simbolo-tinta.png y simbolo-papel.png
+## Perfil
+
+- Usuario: @illescasrunclub (alternativas: @illescas.runclub, @illescasrc)
+- Nombre: Illescas Run Club · Running
+- Foto de perfil: perfil.png
+- Tipo de cuenta: profesional, categoría «Club deportivo» (o «Comunidad» si no sale)
+- Enlace: https://espaseta35.github.io/illescas-run-club/
+- Botón de contacto: ninguno hasta tener el correo del club
 
 ## Bio
 
 Corremos juntos por Illescas
 Todos los ritmos, nadie se queda atrás
 Mar y jue 19:30 · Dom 09:00 + café
+Ven a correr ↓
 
-## Destacadas (portadas en este orden)
+## Destacadas
 
-1. Quedadas: dest-quedadas.png
-2. Rutas: dest-rutas.png
-3. Grupos: dest-grupos.png
-4. Café: dest-cafe.png
-5. Info: dest-info.png
+| Nombre   | Portada            |
+|----------|--------------------|
+| Quedadas | dest-quedadas.png  |
+| Rutas    | dest-rutas.png     |
+| Grupos   | dest-grupos.png    |
+| Café     | dest-cafe.png      |
+| Info     | dest-info.png      |
 
-## Primeros posts (publicar en este orden: el último queda arriba a la izquierda)
+## Primeros posts
 
-1. post-4.png ¿Corres el domingo?
-2. post-3.png Manifiesto
-3. post-2.png Quedadas
-4. post-1.png Presentación
+Publicar en este orden (el último queda arriba a la izquierda):
+
+1. post-4.png
+   Domingo a las 9:00, tirada larga a ritmo de charla y café al terminar. Muy pronto os contamos desde dónde salimos
+
+2. post-3.png
+   Así funciona el club: sin cuotas, sin inscripciones y sin dejar a nadie atrás
+
+3. post-2.png
+   Tres quedadas a la semana: martes rodaje suave, jueves series y domingo tirada larga. ¿Cuál es la tuya?
+
+4. post-1.png
+   Nace Illescas Run Club, un club para correr juntos por Illescas. Da igual si empiezas de cero o vienes a por marca. Síguenos para enterarte de la primera quedada
+
+Hashtags (al final o en el primer comentario):
+#illescas #illescasrunclub #runclub #correr #running #runningtoledo #toledo
 
 ## Historia semanal
 
