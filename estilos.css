@@ -27,6 +27,8 @@ body {
 
 a { color: inherit; text-decoration: none; }
 
+.fina { font-weight: 100; }
+
 ::selection { background: var(--lima); color: var(--negro); }
 
 h1, h2, h3 {
@@ -151,10 +153,10 @@ section { padding: clamp(5rem, 10vw, 9rem) var(--margen); }
 
 .linea { display: block; }
 
-.hueca {
-  color: transparent;
-  -webkit-text-stroke: 2px var(--lima);
-  font-variation-settings: "wdth" 120;
+.fina-lima {
+  color: var(--lima);
+  font-weight: 100;
+  letter-spacing: -.03em;
 }
 
 .portada-pie {
@@ -223,6 +225,8 @@ section { padding: clamp(5rem, 10vw, 9rem) var(--margen); }
   padding: 0 1.6rem;
 }
 
+.cinta-texto span.fina { font-weight: 100; font-style: italic; }
+
 .cinta-texto i { font-style: normal; font-size: 1.4rem; }
 
 @keyframes deslizar { to { transform: translateX(-50%); } }
@@ -273,7 +277,7 @@ section { padding: clamp(5rem, 10vw, 9rem) var(--margen); }
 }
 
 .hora {
-  font-weight: 800;
+  font-weight: 150;
   font-size: clamp(1.8rem, 4vw, 3rem);
   font-variant-numeric: tabular-nums;
   letter-spacing: -.03em;
@@ -343,10 +347,10 @@ section { padding: clamp(5rem, 10vw, 9rem) var(--margen); }
 
 .ritmo {
   margin-top: auto;
-  font-weight: 900;
+  font-weight: 100;
   font-variation-settings: "wdth" 110;
-  font-size: clamp(3.5rem, 7vw, 6rem);
-  letter-spacing: -.05em;
+  font-size: clamp(4rem, 8vw, 7rem);
+  letter-spacing: -.04em;
   line-height: 1;
   font-variant-numeric: tabular-nums;
 }
@@ -428,7 +432,6 @@ section { padding: clamp(5rem, 10vw, 9rem) var(--margen); }
   .marca .logo { font-size: 1.15rem; }
   .datos-portada span:nth-child(2) { display: none; }
   .portada-pie { flex-direction: column; align-items: flex-start; }
-  .hueca { -webkit-text-stroke-width: 1.5px; }
   .fila { grid-template-columns: 3.2rem 1fr auto; row-gap: .2rem; }
   .cabeza-tablero { display: none; }
   .hora { grid-column: 2; }
