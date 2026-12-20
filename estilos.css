@@ -94,6 +94,38 @@ section { padding: clamp(5rem, 10vw, 9rem) var(--margen); }
   border-radius: 999px;
 }
 
+/* grano */
+body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  pointer-events: none;
+  opacity: .07;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+/* brillos */
+.brillo {
+  position: absolute;
+  width: 70vw;
+  aspect-ratio: 1;
+  left: 50%;
+  top: 40%;
+  transform: translate(-50%, -50%);
+  background: radial-gradient(closest-side, rgba(200, 255, 46, .13), transparent);
+  filter: blur(40px);
+  pointer-events: none;
+  animation: respirar 8s ease-in-out infinite;
+}
+
+.brillo-final { top: 55%; width: 60vw; }
+
+@keyframes respirar {
+  0%, 100% { opacity: .7; transform: translate(-50%, -50%) scale(1); }
+  50% { opacity: 1; transform: translate(-50%, -50%) scale(1.08); }
+}
+
 /* portada */
 .portada {
   position: relative;
@@ -325,9 +357,9 @@ section { padding: clamp(5rem, 10vw, 9rem) var(--margen); }
 
 .grupo {
   border: 1px solid var(--linea);
-  border-radius: 20px;
-  padding: 1.6rem;
-  min-height: 300px;
+  border-radius: 24px;
+  padding: 1.8rem;
+  min-height: 340px;
   display: flex;
   flex-direction: column;
   transition: border-color .3s, transform .3s;
@@ -363,39 +395,71 @@ section { padding: clamp(5rem, 10vw, 9rem) var(--margen); }
   margin-left: .3rem;
 }
 
-.grupo p:last-child {
+.grupo .desc {
   margin-top: .8rem;
   font-family: var(--mono);
   font-size: .82rem;
   color: var(--gris);
 }
 
+.intensidad { display: flex; gap: .35rem; margin-top: 1.2rem; }
+.intensidad i { flex: 1; height: 4px; border-radius: 4px; background: var(--linea); }
+.intensidad i.on { background: var(--lima); }
+.grupo-lima .intensidad i { background: rgba(10, 10, 10, .18); }
+.grupo-lima .intensidad i.on { background: var(--negro); }
+
 .grupo-lima { background: var(--lima); color: var(--negro); border-color: var(--lima); }
-.grupo-lima p:last-child { color: rgba(10, 10, 10, .7); }
+.grupo-lima .desc { color: rgba(10, 10, 10, .7); }
 
 /* claves */
-.claves {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 2rem;
-  border-bottom: 1px solid var(--linea);
-}
+.claves { padding-top: clamp(4rem, 8vw, 7rem); padding-bottom: clamp(4rem, 8vw, 7rem); }
 
-.clave { border-top: 1px solid var(--blanco); padding-top: 1.2rem; }
+.lista-claves { list-style: none; border-top: 1px solid var(--linea); }
+
+.clave {
+  display: grid;
+  grid-template-columns: 4rem 1fr auto;
+  align-items: center;
+  gap: 1.5rem;
+  padding: clamp(1.4rem, 3vw, 2.4rem) 0;
+  border-bottom: 1px solid var(--linea);
+  transition: color .3s;
+}
 
 .clave h3 {
-  margin-top: 2.5rem;
-  font-size: clamp(1.6rem, 3vw, 2.4rem);
-  font-variation-settings: "wdth" 115;
+  font-size: clamp(1.6rem, 4.1vw, 3.8rem);
+  font-weight: 800;
+  font-variation-settings: "wdth" 125;
+  letter-spacing: -.035em;
   line-height: .95;
+  transition: transform .4s cubic-bezier(.2, .7, .2, 1);
 }
+
+.dato {
+  font-family: var(--mono);
+  font-size: .78rem;
+  text-transform: uppercase;
+  color: var(--gris);
+  border: 1px solid var(--linea);
+  border-radius: 999px;
+  padding: .35rem .85rem;
+  white-space: nowrap;
+  transition: background .3s, color .3s, border-color .3s;
+}
+
+.clave:hover h3 { color: var(--lima); transform: translateX(.6rem); }
+.clave:hover .dato { background: var(--lima); color: var(--negro); border-color: var(--lima); }
 
 /* únete */
 .unete {
+  position: relative;
+  overflow: hidden;
   text-align: center;
   padding-top: clamp(6rem, 14vw, 12rem);
   padding-bottom: clamp(6rem, 14vw, 12rem);
 }
+
+.unete .num, .unete h2, .unete .boton { position: relative; }
 
 .unete h2 {
   font-size: clamp(2.4rem, 10vw, 10rem);
@@ -438,9 +502,11 @@ section { padding: clamp(5rem, 10vw, 9rem) var(--margen); }
   .sesion { grid-column: 2 / 4; grid-row: 2; }
   .dist { grid-column: 3; grid-row: 1; }
   .dia { grid-row: 1 / 3; align-self: start; padding-top: .5rem; }
-  .grupos, .claves { grid-template-columns: 1fr; }
-  .grupo { min-height: 220px; }
-  .clave h3 { margin-top: 1.2rem; }
+  .grupos { grid-template-columns: 1fr; }
+  .clave { grid-template-columns: 2.2rem 1fr; row-gap: .7rem; }
+  .dato { grid-column: 2; justify-self: start; }
+  .grupo { min-height: 240px; }
+  .brillo { width: 140vw; }
 }
 
 @media (prefers-reduced-motion: reduce) {

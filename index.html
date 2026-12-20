@@ -26,6 +26,7 @@
   <main>
 
     <section class="portada">
+      <div class="brillo" aria-hidden="true"></div>
       <svg class="pista" viewBox="0 0 1000 560" aria-hidden="true">
         <rect x="20"  y="20"  width="960" height="520" rx="260" />
         <rect x="60"  y="60"  width="880" height="440" rx="220" />
@@ -91,28 +92,46 @@
         <article class="grupo">
           <span class="etiqueta">Grupo A</span>
           <p class="ritmo">6:30<small>/km</small></p>
-          <p>Para empezar o volver. Aquí se va charlando</p>
+          <p class="desc">Para empezar o volver. Aquí se va charlando</p>
+          <div class="intensidad" aria-label="Intensidad 1 de 3"><i class="on"></i><i></i><i></i></div>
         </article>
         <article class="grupo">
           <span class="etiqueta">Grupo B</span>
           <p class="ritmo">5:30<small>/km</small></p>
-          <p>Ritmo alegre para los que ya corren a menudo</p>
+          <p class="desc">Ritmo alegre para los que ya corren a menudo</p>
+          <div class="intensidad" aria-label="Intensidad 2 de 3"><i class="on"></i><i class="on"></i><i></i></div>
         </article>
         <article class="grupo grupo-lima">
           <span class="etiqueta">Grupo C</span>
           <p class="ritmo">4:45<small>/km</small></p>
-          <p>Para los que vienen a apretar</p>
+          <p class="desc">Para los que vienen a apretar</p>
+          <div class="intensidad" aria-label="Intensidad 3 de 3"><i class="on"></i><i class="on"></i><i class="on"></i></div>
         </article>
       </div>
     </section>
 
     <section class="claves">
-      <div class="clave"><span class="num">01</span><h3>Gratis y <span class="fina">sin apuntarse</span></h3></div>
-      <div class="clave"><span class="num">02</span><h3>Todos <span class="fina">acabamos juntos</span></h3></div>
-      <div class="clave"><span class="num">03</span><h3>El café después <span class="fina">es obligatorio</span></h3></div>
+      <ul class="lista-claves">
+        <li class="clave">
+          <span class="num">01</span>
+          <h3>Gratis y sin apuntarse</h3>
+          <span class="dato">0 €</span>
+        </li>
+        <li class="clave">
+          <span class="num">02</span>
+          <h3>Todos acabamos juntos</h3>
+          <span class="dato">Nadie atrás</span>
+        </li>
+        <li class="clave">
+          <span class="num">03</span>
+          <h3>Café al terminar</h3>
+          <span class="dato">Obligatorio</span>
+        </li>
+      </ul>
     </section>
 
     <section id="unete" class="unete">
+      <div class="brillo brillo-final" aria-hidden="true"></div>
       <p class="num">[03]</p>
       <h2>¿Corres<br><span class="fina">el</span> domingo?</h2>
       <a class="boton boton-grande" href="#quedadas">Mira las quedadas <span aria-hidden="true">→</span></a>
