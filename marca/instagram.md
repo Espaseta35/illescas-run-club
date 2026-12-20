@@ -2,7 +2,8 @@
 
 Usuario: @illescasrunclub (comprobar que está libre)
 Nombre: Illescas Run Club
-Foto de perfil: perfil.png
+Foto de perfil: perfil.png (la i con el punto azul)
+Logotipo: logo-tinta.png y logo-papel.png · Símbolo: simbolo-tinta.png y simbolo-papel.png
 
 ## Bio
 

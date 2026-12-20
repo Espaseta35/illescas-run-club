@@ -83,7 +83,7 @@ body.todas .pieza { display: block; margin: 40px; outline: 1px dashed #bbb; }
 /* dorsal */
 .dorsal { position: relative; background: var(--papel); color: var(--tinta); border-radius: 14px; overflow: hidden; box-shadow: 0 2px 2px rgba(0,0,0,.05), 0 40px 70px -30px rgba(17,17,16,.45); }
 .dorsal .banda { display: flex; justify-content: space-between; align-items: center; background: var(--tinta); color: var(--papel); font-family: var(--mono); text-transform: uppercase; }
-.dorsal .banda b { font-family: var(--display); font-weight: 900; font-variation-settings: "wdth" 150; }
+.dorsal .banda .wm { color: var(--papel); }
 .dorsal .cuerpo { text-align: center; }
 .dorsal .dia { font-family: var(--mono); text-transform: uppercase; letter-spacing: .14em; color: var(--gris); }
 .dorsal .hora { font-weight: 900; font-variation-settings: "wdth" 110; letter-spacing: -.05em; line-height: 1; }
@@ -98,7 +98,7 @@ body.todas .pieza { display: block; margin: 40px; outline: 1px dashed #bbb; }
 /* tamaño pequeño (post 2) */
 .dorsal.peq { width: 300px; --ag: 12px; }
 .dorsal.peq .banda { padding: 14px 18px; font-size: 14px; }
-.dorsal.peq .banda b { font-size: 20px; }
+.dorsal.peq .banda .wm { font-size: 24px; }
 .dorsal.peq .cuerpo { padding: 34px 20px 22px; }
 .dorsal.peq .dia { font-size: 15px; }
 .dorsal.peq .hora { font-size: 92px; margin: 10px 0 14px; }
@@ -111,7 +111,7 @@ body.todas .pieza { display: block; margin: 40px; outline: 1px dashed #bbb; }
 /* tamaño grande (historia) */
 .dorsal.gran { width: 820px; --ag: 26px; }
 .dorsal.gran .banda { padding: 30px 44px; font-size: 28px; }
-.dorsal.gran .banda b { font-size: 44px; }
+.dorsal.gran .banda .wm { font-size: 52px; }
 .dorsal.gran .cuerpo { padding: 90px 50px 60px; }
 .dorsal.gran .dia { font-size: 34px; }
 .dorsal.gran .hora { font-size: 205px; margin: 24px 0 34px; }
@@ -148,34 +148,37 @@ body.todas .pieza { display: block; margin: 40px; outline: 1px dashed #bbb; }
 #historia .arriba h2 { text-transform: uppercase; font-size: 120px; line-height: .86; letter-spacing: -.04em; font-variation-settings: "wdth" 140; }
 #historia .dorsal { position: absolute; left: 50%; top: 560px; transform: translateX(-50%) rotate(-2deg); }
 #historia .abajo { position: absolute; left: 80px; right: 80px; bottom: 200px; font-family: var(--mono); font-size: 28px; text-transform: uppercase; color: var(--gris); text-align: center; }
+
+/* logotipo: illescas con el punto de la i en cobalto */
+.wm { font-family: var(--display); font-weight: 900; font-variation-settings: "wdth" 125; letter-spacing: -.06em; text-transform: none; white-space: nowrap; }
+.wm .tallo { position: relative; display: inline-block; width: .2em; height: .6em; background: currentColor; margin-right: .07em; }
+.wm .tallo::after { content: ""; position: absolute; left: 50%; bottom: calc(100% + .08em); width: .27em; height: .27em; border-radius: 50%; background: var(--cobalto); transform: translateX(-50%); }
+
+.logo-final { display: none; flex-direction: column; align-items: flex-start; }
+.activa.logo-final { display: flex; }
+.logo-final .wm { font-size: 260px; line-height: 1; }
+.logo-final .rc { width: 100%; display: flex; justify-content: space-between; margin-top: 22px; font-family: var(--mono); font-size: 46px; text-transform: uppercase; letter-spacing: .04em; }
+.logo-final .rc span:last-child { color: var(--cobalto); }
+.simbolo { width: 800px; height: 800px; display: none; align-items: flex-end; justify-content: center; padding-bottom: 150px; }
+.simbolo.activa { display: flex; }
+.simbolo .wm { font-size: 640px; line-height: 0; }
+.simbolo .tallo { margin: 0; }
+#perfil { background: var(--hueso) !important; color: var(--tinta) !important; display: none; align-items: flex-end; justify-content: center; padding-bottom: 270px; }
+#perfil.activa { display: flex; }
+#perfil .wm { font-size: 660px; line-height: 0; }
+#perfil .tallo { margin: 0; }
 </style>
 </head>
 <body>
 
 <!-- LOGOS -->
-<div class="logo-bloque pieza" id="logo-tinta"><div class="lockup c-tinta"><span class="l1">Illescas</span><span class="l2">Run Club</span></div></div>
-<div class="logo-bloque pieza" id="logo-papel"><div class="lockup c-papel"><span class="l1">Illescas</span><span class="l2">Run Club</span></div></div>
-
-<div class="emblema-bloque pieza" id="emblema-cobalto">
-  <div class="emblema" style="color: var(--cobalto)">
-    <svg viewBox="0 0 1200 680" stroke="currentColor"><rect x="6" y="6" width="1188" height="668" rx="334" stroke-width="12"/><rect x="66" y="66" width="1068" height="548" rx="274" stroke-width="4"/></svg>
-    <span class="irc">IRC</span>
-  </div>
-</div>
-<div class="emblema-bloque pieza" id="emblema-tinta">
-  <div class="emblema" style="color: var(--tinta)">
-    <svg viewBox="0 0 1200 680" stroke="currentColor"><rect x="6" y="6" width="1188" height="668" rx="334" stroke-width="12"/><rect x="66" y="66" width="1068" height="548" rx="274" stroke-width="4"/></svg>
-    <span class="irc">IRC</span>
-  </div>
-</div>
+<div class="logo-bloque pieza" id="logo-tinta"><div class="logo-final activa" style="color:var(--tinta)"><span class="wm"><span class="tallo"></span>llescas</span><div class="rc"><span>Run Club</span><span>Est. 2026</span></div></div></div>
+<div class="logo-bloque pieza" id="logo-papel"><div class="logo-final activa" style="color:var(--papel)"><span class="wm"><span class="tallo"></span>llescas</span><div class="rc"><span>Run Club</span><span>Est. 2026</span></div></div></div>
+<div class="pieza simbolo" id="simbolo-tinta" style="color:var(--tinta)"><span class="wm"><span class="tallo"></span></span></div>
+<div class="pieza simbolo" id="simbolo-papel" style="color:var(--papel)"><span class="wm"><span class="tallo"></span></span></div>
 
 <!-- PERFIL -->
-<div class="pieza grano grano-claro" id="perfil">
-  <div class="emblema">
-    <svg viewBox="0 0 1200 680" stroke="currentColor"><rect x="6" y="6" width="1188" height="668" rx="334" stroke-width="12"/><rect x="66" y="66" width="1068" height="548" rx="274" stroke-width="4"/></svg>
-    <span class="irc">IRC</span>
-  </div>
-</div>
+<div class="pieza grano" id="perfil"><span class="wm"><span class="tallo"></span></span></div>
 
 <!-- DESTACADAS -->
 <div class="pieza destacada" id="dest-quedadas">
@@ -208,9 +211,9 @@ body.todas .pieza { display: block; margin: 40px; outline: 1px dashed #bbb; }
   <h2 class="titulo"><span class="negra">Queda</span><span class="fina">das</span></h2>
   <p class="sub">Tres salidas a la semana. Ponte el dorsal</p>
   <div class="fila">
-    <div class="dorsal peq"><div class="banda"><b>IRC</b><span>Nº 01</span></div><div class="cuerpo"><p class="dia">Martes</p><p class="hora">19:30</p><p class="sesion">Rodaje suave</p><p class="dist">5–6 km</p></div><div class="chip"></div><i class="agujero a1"></i><i class="agujero a2"></i><i class="agujero a3"></i><i class="agujero a4"></i></div>
-    <div class="dorsal peq"><div class="banda"><b>IRC</b><span>Nº 02</span></div><div class="cuerpo"><p class="dia">Jueves</p><p class="hora">19:30</p><p class="sesion">Series</p><p class="dist">6 km</p></div><div class="chip"></div><i class="agujero a1"></i><i class="agujero a2"></i><i class="agujero a3"></i><i class="agujero a4"></i></div>
-    <div class="dorsal peq azul"><div class="banda"><b>IRC</b><span>Nº 03</span></div><div class="cuerpo"><p class="dia">Domingo</p><p class="hora">09:00</p><p class="sesion">Tirada larga</p><p class="dist">8–12 km · y café</p></div><div class="chip"></div><i class="agujero a1"></i><i class="agujero a2"></i><i class="agujero a3"></i><i class="agujero a4"></i></div>
+    <div class="dorsal peq"><div class="banda"><span class="wm"><span class="tallo"></span>llescas</span><span>Nº 01</span></div><div class="cuerpo"><p class="dia">Martes</p><p class="hora">19:30</p><p class="sesion">Rodaje suave</p><p class="dist">5–6 km</p></div><div class="chip"></div><i class="agujero a1"></i><i class="agujero a2"></i><i class="agujero a3"></i><i class="agujero a4"></i></div>
+    <div class="dorsal peq"><div class="banda"><span class="wm"><span class="tallo"></span>llescas</span><span>Nº 02</span></div><div class="cuerpo"><p class="dia">Jueves</p><p class="hora">19:30</p><p class="sesion">Series</p><p class="dist">6 km</p></div><div class="chip"></div><i class="agujero a1"></i><i class="agujero a2"></i><i class="agujero a3"></i><i class="agujero a4"></i></div>
+    <div class="dorsal peq azul"><div class="banda"><span class="wm"><span class="tallo"></span>llescas</span><span>Nº 03</span></div><div class="cuerpo"><p class="dia">Domingo</p><p class="hora">09:00</p><p class="sesion">Tirada larga</p><p class="dist">8–12 km · y café</p></div><div class="chip"></div><i class="agujero a1"></i><i class="agujero a2"></i><i class="agujero a3"></i><i class="agujero a4"></i></div>
   </div>
 </div>
 
@@ -229,7 +232,7 @@ body.todas .pieza { display: block; margin: 40px; outline: 1px dashed #bbb; }
 <!-- HISTORIA -->
 <div class="pieza historia grano" id="historia">
   <div class="arriba"><h2><span class="negra">Esta</span> <span class="fina">semana</span></h2></div>
-  <div class="dorsal gran azul"><div class="banda"><b>IRC</b><span>Nº 03</span></div><div class="cuerpo"><p class="dia">Domingo</p><p class="hora">09:00</p><p class="sesion">Tirada larga</p><p class="dist">8–12 km · y café</p></div><div class="chip"></div><i class="agujero a1"></i><i class="agujero a2"></i><i class="agujero a3"></i><i class="agujero a4"></i></div>
+  <div class="dorsal gran azul"><div class="banda"><span class="wm"><span class="tallo"></span>llescas</span><span>Nº 03</span></div><div class="cuerpo"><p class="dia">Domingo</p><p class="hora">09:00</p><p class="sesion">Tirada larga</p><p class="dist">8–12 km · y café</p></div><div class="chip"></div><i class="agujero a1"></i><i class="agujero a2"></i><i class="agujero a3"></i><i class="agujero a4"></i></div>
   <p class="abajo">Todos los ritmos, nadie se queda atrás</p>
 </div>
 

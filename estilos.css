@@ -66,19 +66,22 @@ section { padding: clamp(5rem, 10vw, 9rem) var(--margen); }
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding: 1rem var(--margen);
-  color: var(--papel);
-  mix-blend-mode: difference;
+  padding: .9rem var(--margen);
+  color: var(--tinta);
+  background: rgba(236, 234, 228, .82);
+  backdrop-filter: blur(14px) saturate(1.2);
+  -webkit-backdrop-filter: blur(14px) saturate(1.2);
+  border-bottom: 1px solid var(--linea);
 }
 
 .marca { display: flex; align-items: center; gap: .7rem; }
 
-.logo {
-  font-weight: 900;
-  font-variation-settings: "wdth" 150;
-  font-size: 1.15rem;
-  letter-spacing: -.02em;
-}
+/* logotipo: illescas con el punto de la i en cobalto */
+.wm { font-family: var(--display); font-weight: 900; font-variation-settings: "wdth" 125; letter-spacing: -.06em; text-transform: none; white-space: nowrap; }
+.wm .tallo { position: relative; display: inline-block; width: .2em; height: .6em; background: currentColor; margin-right: .07em; }
+.wm .tallo::after { content: ""; position: absolute; left: 50%; bottom: calc(100% + .08em); width: .27em; height: .27em; border-radius: 50%; background: var(--cobalto); transform: translateX(-50%); }
+
+.marca .wm { font-size: 1.6rem; line-height: 1; }
 
 .marca-texto,
 .cabecera nav a {
@@ -318,12 +321,7 @@ section { padding: clamp(5rem, 10vw, 9rem) var(--margen); }
   text-transform: uppercase;
 }
 
-.dorsal-banda span:first-child {
-  font-family: var(--display);
-  font-weight: 900;
-  font-variation-settings: "wdth" 150;
-  font-size: 1rem;
-}
+.dorsal-banda .wm { font-size: 1.15rem; line-height: 1; }
 
 .dorsal-cuerpo { padding: 2.2rem 2rem 1.6rem; text-align: center; }
 
