@@ -4,10 +4,19 @@
 
 - Usuario: @illescasrunclub (alternativas: @illescas.runclub, @illescasrc)
 - Nombre: Illescas Run Club · Running
-- Foto de perfil: perfil.png
+- Foto de perfil: perfil.png (la i). Alternativa con todo el texto: logo-cuadrado-hueso.png o logo-cuadrado-cobalto.png
 - Tipo de cuenta: profesional, categoría «Club deportivo» (o «Comunidad» si no sale)
 - Enlace: https://espaseta35.github.io/illescas-run-club/
 - Botón de contacto: ninguno hasta tener el correo del club
+
+## Logos
+
+- Apilado (illescas / run club): logo-tinta.png, logo-papel.png (transparentes), logo-cobalto.png
+- En una línea: logo-linea-tinta.png, logo-linea-papel.png (transparentes)
+- Cuadrado para Instagram: logo-cuadrado-hueso.png, logo-cuadrado-cobalto.png
+- Solo la i: simbolo-tinta.png, simbolo-papel.png
+
+La carpeta para-subir/ tiene las imágenes numeradas en el orden de publicación.
 
 ## Bio
 

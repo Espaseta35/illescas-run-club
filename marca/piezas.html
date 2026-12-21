@@ -71,14 +71,12 @@ body.todas .pieza { display: block; margin: 40px; outline: 1px dashed #bbb; }
 /* post 1: presentación */
 #post-1 { background: var(--hueso); color: var(--tinta); }
 #post-1 .pista-fondo { width: 1700px; left: 50%; top: 42%; transform: translate(-50%, -50%) rotate(-8deg); }
-#post-1 .titulo { position: absolute; left: 64px; bottom: 300px; text-transform: uppercase; line-height: .86; letter-spacing: -.05em; font-variation-settings: "wdth" 150; }
-#post-1 .titulo span { display: block; font-size: 128px; }
-#post-1 .titulo .fina { letter-spacing: -.03em; }
+#post-1 .titulo { position: absolute; left: 80px; bottom: 290px; font-size: 158px; color: var(--tinta); }
 #post-1 .pie { position: absolute; left: 70px; right: 70px; bottom: 90px; padding-top: 34px; border-top: 2px solid rgba(17,17,16,.14); display: flex; justify-content: space-between; align-items: center; }
 #post-1 .pie p { font-family: var(--mono); font-size: 26px; color: var(--gris); max-width: 17em; line-height: 1.4; }
 .pastilla { font-weight: 800; font-variation-settings: "wdth" 120; text-transform: uppercase; font-size: 28px; padding: 22px 36px; border-radius: 999px; background: var(--tinta); color: var(--papel); }
 .pastilla.azul { background: var(--cobalto); }
-.punto-vuelta { stroke: var(--cobalto) !important; stroke-width: 5 !important; stroke-linecap: round; stroke-dasharray: 7 93; stroke-dashoffset: -64; }
+.punto-vuelta { stroke: var(--cobalto) !important; stroke-width: 5 !important; stroke-linecap: round; stroke-dasharray: 7 93; stroke-dashoffset: -28; }
 
 /* dorsal */
 .dorsal { position: relative; background: var(--papel); color: var(--tinta); border-radius: 14px; overflow: hidden; box-shadow: 0 2px 2px rgba(0,0,0,.05), 0 40px 70px -30px rgba(17,17,16,.45); }
@@ -96,12 +94,12 @@ body.todas .pieza { display: block; margin: 40px; outline: 1px dashed #bbb; }
 .dorsal.azul .chip { --barra: var(--papel); }
 
 /* tamaño pequeño (post 2) */
-.dorsal.peq { width: 300px; --ag: 12px; }
+.dorsal.peq { width: 286px; --ag: 12px; }
 .dorsal.peq .banda { padding: 14px 18px; font-size: 14px; }
 .dorsal.peq .banda .wm { font-size: 24px; }
 .dorsal.peq .cuerpo { padding: 34px 20px 22px; }
 .dorsal.peq .dia { font-size: 15px; }
-.dorsal.peq .hora { font-size: 92px; margin: 10px 0 14px; }
+.dorsal.peq .hora { font-size: 80px; margin: 10px 0 14px; }
 .dorsal.peq .sesion { font-size: 26px; }
 .dorsal.peq .dist { font-size: 14px; margin-top: 6px; }
 .dorsal.peq .chip { height: 44px; margin: 0 34px 30px; }
@@ -112,12 +110,12 @@ body.todas .pieza { display: block; margin: 40px; outline: 1px dashed #bbb; }
 .dorsal.gran { width: 820px; --ag: 26px; }
 .dorsal.gran .banda { padding: 30px 44px; font-size: 28px; }
 .dorsal.gran .banda .wm { font-size: 52px; }
-.dorsal.gran .cuerpo { padding: 90px 50px 60px; }
+.dorsal.gran .cuerpo { padding: 60px 50px 40px; }
 .dorsal.gran .dia { font-size: 34px; }
-.dorsal.gran .hora { font-size: 205px; margin: 24px 0 34px; }
-.dorsal.gran .sesion { font-size: 66px; }
+.dorsal.gran .hora { font-size: 185px; margin: 18px 0 26px; }
+.dorsal.gran .sesion { font-size: 58px; }
 .dorsal.gran .dist { font-size: 30px; margin-top: 16px; }
-.dorsal.gran .chip { height: 110px; margin: 0 90px 80px; }
+.dorsal.gran .chip { height: 90px; margin: 0 90px 64px; }
 .dorsal.gran .a1 { top: 136px; left: 30px; } .dorsal.gran .a2 { top: 136px; right: 30px; }
 .dorsal.gran .a3 { bottom: 30px; left: 30px; } .dorsal.gran .a4 { bottom: 30px; right: 30px; }
 
@@ -125,7 +123,7 @@ body.todas .pieza { display: block; margin: 40px; outline: 1px dashed #bbb; }
 #post-2 { background: var(--hueso); color: var(--tinta); }
 #post-2 .titulo { position: absolute; left: 64px; top: 150px; text-transform: uppercase; font-size: 128px; line-height: .86; letter-spacing: -.04em; font-variation-settings: "wdth" 130; }
 #post-2 .sub { position: absolute; left: 70px; top: 320px; font-family: var(--mono); font-size: 24px; color: var(--gris); }
-#post-2 .fila { position: absolute; left: 0; right: 0; top: 500px; display: flex; justify-content: center; gap: 30px; }
+#post-2 .fila { position: absolute; left: 0; right: 0; top: 500px; display: flex; justify-content: center; gap: 22px; }
 #post-2 .fila .dorsal:nth-child(1) { transform: rotate(-3deg); }
 #post-2 .fila .dorsal:nth-child(2) { transform: rotate(2deg) translateY(50px); }
 #post-2 .fila .dorsal:nth-child(3) { transform: rotate(-1.5deg); }
@@ -139,15 +137,15 @@ body.todas .pieza { display: block; margin: 40px; outline: 1px dashed #bbb; }
 /* post 4: domingo */
 #post-4 { background: var(--tinta); color: var(--papel); }
 #post-4 .num { color: rgba(251,250,247,.5); }
-#post-4 h2 { position: absolute; left: 0; right: 0; top: 330px; text-align: center; text-transform: uppercase; font-weight: 900; font-variation-settings: "wdth" 150; font-size: 112px; line-height: .9; letter-spacing: -.05em; }
+#post-4 h2 { position: absolute; left: 0; right: 0; top: 330px; text-align: center; text-transform: uppercase; font-weight: 900; font-variation-settings: "wdth" 150; font-size: 102px; line-height: .9; letter-spacing: -.05em; }
 #post-4 .abajo { position: absolute; left: 0; right: 0; bottom: 200px; display: flex; justify-content: center; }
 
 /* historia */
 #historia { background: var(--hueso); color: var(--tinta); }
-#historia .arriba { position: absolute; left: 80px; right: 80px; top: 200px; }
+#historia .arriba { position: absolute; left: 80px; right: 80px; top: 300px; }
 #historia .arriba h2 { text-transform: uppercase; font-size: 120px; line-height: .86; letter-spacing: -.04em; font-variation-settings: "wdth" 140; }
-#historia .dorsal { position: absolute; left: 50%; top: 560px; transform: translateX(-50%) rotate(-2deg); }
-#historia .abajo { position: absolute; left: 80px; right: 80px; bottom: 200px; font-family: var(--mono); font-size: 28px; text-transform: uppercase; color: var(--gris); text-align: center; }
+#historia .dorsal { position: absolute; left: 50%; top: 570px; transform: translateX(-50%) rotate(-2deg); }
+#historia .abajo { position: absolute; left: 80px; right: 80px; bottom: 390px; font-family: var(--mono); font-size: 28px; text-transform: uppercase; color: var(--gris); text-align: center; }
 
 /* logotipo: illescas con el punto de la i en cobalto */
 .wm { font-family: var(--display); font-weight: 900; font-variation-settings: "wdth" 125; letter-spacing: -.06em; text-transform: none; white-space: nowrap; }
@@ -167,13 +165,37 @@ body.todas .pieza { display: block; margin: 40px; outline: 1px dashed #bbb; }
 #perfil.activa { display: flex; }
 #perfil .wm { font-size: 660px; line-height: 0; }
 #perfil .tallo { margin: 0; }
+
+/* logotipo completo */
+.wm-rc { display: block; font-family: var(--display); font-weight: 100; font-variation-settings: "wdth" 125; letter-spacing: -.05em; line-height: 1; white-space: nowrap; }
+.lc-apilado { display: inline-flex; flex-direction: column; align-items: flex-start; }
+.lc-apilado .wm, .lc-apilado .wm-rc { display: block; line-height: .92; }
+.lc-apilado .wm-rc { margin-top: -.06em; }
+.lc-linea { display: inline-flex; align-items: baseline; gap: .26em; }
+.lc-linea .wm-rc { display: inline; }
+.bloque-logo { display: none; align-items: center; justify-content: center; }
+.bloque-logo.activa { display: flex; }
+#logo-tinta, #logo-papel { width: 1500px; height: 900px; font-size: 230px; }
+#logo-linea-tinta, #logo-linea-papel { width: 2600px; height: 520px; font-size: 220px; }
+#logo-cobalto { width: 1500px; height: 900px; font-size: 230px; background: var(--cobalto); color: var(--papel); }
+#logo-cobalto .wm .tallo::after { background: var(--papel); }
+
+#logo-cuadrado-hueso, #logo-cuadrado-cobalto { width: 1080px; height: 1080px; font-size: 150px; }
+#logo-cuadrado-hueso { background: var(--hueso); color: var(--tinta); }
+#logo-cuadrado-cobalto { background: var(--cobalto); color: var(--papel); }
+#logo-cuadrado-cobalto .wm .tallo::after { background: var(--papel); }
 </style>
 </head>
 <body>
 
 <!-- LOGOS -->
-<div class="logo-bloque pieza" id="logo-tinta"><div class="logo-final activa" style="color:var(--tinta)"><span class="wm"><span class="tallo"></span>llescas</span><div class="rc"><span>Run Club</span><span>Est. 2026</span></div></div></div>
-<div class="logo-bloque pieza" id="logo-papel"><div class="logo-final activa" style="color:var(--papel)"><span class="wm"><span class="tallo"></span>llescas</span><div class="rc"><span>Run Club</span><span>Est. 2026</span></div></div></div>
+<div class="pieza bloque-logo" id="logo-tinta" style="color:var(--tinta)"><div class="lc-apilado"><span class="wm"><span class="tallo"></span>llescas</span><span class="wm-rc">run club</span></div></div>
+<div class="pieza bloque-logo" id="logo-papel" style="color:var(--papel)"><div class="lc-apilado"><span class="wm"><span class="tallo"></span>llescas</span><span class="wm-rc">run club</span></div></div>
+<div class="pieza bloque-logo" id="logo-linea-tinta" style="color:var(--tinta)"><div class="lc-linea"><span class="wm"><span class="tallo"></span>llescas</span><span class="wm-rc">run club</span></div></div>
+<div class="pieza bloque-logo" id="logo-linea-papel" style="color:var(--papel)"><div class="lc-linea"><span class="wm"><span class="tallo"></span>llescas</span><span class="wm-rc">run club</span></div></div>
+<div class="pieza bloque-logo grano" id="logo-cuadrado-hueso"><div class="lc-apilado"><span class="wm"><span class="tallo"></span>llescas</span><span class="wm-rc">run club</span></div></div>
+<div class="pieza bloque-logo grano grano-claro" id="logo-cuadrado-cobalto"><div class="lc-apilado"><span class="wm"><span class="tallo"></span>llescas</span><span class="wm-rc">run club</span></div></div>
+<div class="pieza bloque-logo" id="logo-cobalto"><div class="lc-apilado"><span class="wm"><span class="tallo"></span>llescas</span><span class="wm-rc">run club</span></div></div>
 <div class="pieza simbolo" id="simbolo-tinta" style="color:var(--tinta)"><span class="wm"><span class="tallo"></span></span></div>
 <div class="pieza simbolo" id="simbolo-papel" style="color:var(--papel)"><span class="wm"><span class="tallo"></span></span></div>
 
@@ -201,7 +223,7 @@ body.todas .pieza { display: block; margin: 40px; outline: 1px dashed #bbb; }
 <div class="pieza post grano" id="post-1">
   <svg class="pista-fondo" viewBox="0 0 1000 560"><rect x="20" y="20" width="960" height="520" rx="260"/><rect x="60" y="60" width="880" height="440" rx="220"/><rect x="100" y="100" width="800" height="360" rx="180"/><rect x="140" y="140" width="720" height="280" rx="140"/><rect class="punto-vuelta" x="20" y="20" width="960" height="520" rx="260" pathLength="100"/></svg>
   <div class="fila-datos" style="top:70px;color:var(--gris)"><span>40.12°N 3.85°W</span><span>Est. 2026</span><span style="color:var(--tinta)">Nº 01</span></div>
-  <div class="titulo"><span class="negra">Illescas</span><span class="fina">Run Club</span></div>
+  <div class="titulo"><div class="lc-apilado"><span class="wm"><span class="tallo"></span>llescas</span><span class="wm-rc">run club</span></div></div>
   <div class="pie"><p>Corremos juntos por Illescas. Todos los ritmos, nadie se queda atrás</p><span class="pastilla">Muy pronto</span></div>
 </div>
 
