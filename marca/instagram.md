@@ -11,8 +11,7 @@
 
 ## Logos
 
-- Apilado (illescas / run club): logo-tinta.png, logo-papel.png (transparentes), logo-cobalto.png
-- En una línea: logo-linea-tinta.png, logo-linea-papel.png (transparentes)
+- illescas + RUN CLUB · EST. 2026: logo-tinta.png, logo-papel.png (transparentes), logo-cobalto.png
 - Cuadrado para Instagram: logo-cuadrado-hueso.png, logo-cuadrado-cobalto.png
 - Solo la i: simbolo-tinta.png, simbolo-papel.png
 

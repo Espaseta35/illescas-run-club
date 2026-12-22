@@ -71,7 +71,9 @@ body.todas .pieza { display: block; margin: 40px; outline: 1px dashed #bbb; }
 /* post 1: presentación */
 #post-1 { background: var(--hueso); color: var(--tinta); }
 #post-1 .pista-fondo { width: 1700px; left: 50%; top: 42%; transform: translate(-50%, -50%) rotate(-8deg); }
-#post-1 .titulo { position: absolute; left: 80px; bottom: 290px; font-size: 158px; color: var(--tinta); }
+#post-1 .titulo { position: absolute; left: 64px; bottom: 300px; text-transform: uppercase; line-height: .86; letter-spacing: -.05em; font-variation-settings: "wdth" 150; }
+#post-1 .titulo span { display: block; font-size: 122px; }
+#post-1 .titulo .fina { letter-spacing: -.03em; }
 #post-1 .pie { position: absolute; left: 70px; right: 70px; bottom: 90px; padding-top: 34px; border-top: 2px solid rgba(17,17,16,.14); display: flex; justify-content: space-between; align-items: center; }
 #post-1 .pie p { font-family: var(--mono); font-size: 26px; color: var(--gris); max-width: 17em; line-height: 1.4; }
 .pastilla { font-weight: 800; font-variation-settings: "wdth" 120; text-transform: uppercase; font-size: 28px; padding: 22px 36px; border-radius: 999px; background: var(--tinta); color: var(--papel); }
@@ -184,18 +186,21 @@ body.todas .pieza { display: block; margin: 40px; outline: 1px dashed #bbb; }
 #logo-cuadrado-hueso { background: var(--hueso); color: var(--tinta); }
 #logo-cuadrado-cobalto { background: var(--cobalto); color: var(--papel); }
 #logo-cuadrado-cobalto .wm .tallo::after { background: var(--papel); }
+
+/* logotipo: illescas + RUN CLUB / EST. 2026 en mono */
+.lc-apilado .rc { display: flex; justify-content: space-between; align-self: stretch; margin-top: .1em; font-family: var(--mono); font-weight: 400; font-size: .177em; text-transform: uppercase; letter-spacing: .04em; line-height: 1.2; }
+.lc-apilado .rc span:last-child { color: var(--cobalto); }
+#logo-cobalto .rc span:last-child, #logo-cuadrado-cobalto .rc span:last-child { color: var(--papel); opacity: .75; }
 </style>
 </head>
 <body>
 
 <!-- LOGOS -->
-<div class="pieza bloque-logo" id="logo-tinta" style="color:var(--tinta)"><div class="lc-apilado"><span class="wm"><span class="tallo"></span>llescas</span><span class="wm-rc">run club</span></div></div>
-<div class="pieza bloque-logo" id="logo-papel" style="color:var(--papel)"><div class="lc-apilado"><span class="wm"><span class="tallo"></span>llescas</span><span class="wm-rc">run club</span></div></div>
-<div class="pieza bloque-logo" id="logo-linea-tinta" style="color:var(--tinta)"><div class="lc-linea"><span class="wm"><span class="tallo"></span>llescas</span><span class="wm-rc">run club</span></div></div>
-<div class="pieza bloque-logo" id="logo-linea-papel" style="color:var(--papel)"><div class="lc-linea"><span class="wm"><span class="tallo"></span>llescas</span><span class="wm-rc">run club</span></div></div>
-<div class="pieza bloque-logo grano" id="logo-cuadrado-hueso"><div class="lc-apilado"><span class="wm"><span class="tallo"></span>llescas</span><span class="wm-rc">run club</span></div></div>
-<div class="pieza bloque-logo grano grano-claro" id="logo-cuadrado-cobalto"><div class="lc-apilado"><span class="wm"><span class="tallo"></span>llescas</span><span class="wm-rc">run club</span></div></div>
-<div class="pieza bloque-logo" id="logo-cobalto"><div class="lc-apilado"><span class="wm"><span class="tallo"></span>llescas</span><span class="wm-rc">run club</span></div></div>
+<div class="pieza bloque-logo" id="logo-tinta" style="color:var(--tinta)"><div class="lc-apilado"><span class="wm"><span class="tallo"></span>llescas</span><span class="rc"><span>Run Club</span><span>Est. 2026</span></span></div></div>
+<div class="pieza bloque-logo" id="logo-papel" style="color:var(--papel)"><div class="lc-apilado"><span class="wm"><span class="tallo"></span>llescas</span><span class="rc"><span>Run Club</span><span>Est. 2026</span></span></div></div>
+<div class="pieza bloque-logo grano" id="logo-cuadrado-hueso"><div class="lc-apilado"><span class="wm"><span class="tallo"></span>llescas</span><span class="rc"><span>Run Club</span><span>Est. 2026</span></span></div></div>
+<div class="pieza bloque-logo grano grano-claro" id="logo-cuadrado-cobalto"><div class="lc-apilado"><span class="wm"><span class="tallo"></span>llescas</span><span class="rc"><span>Run Club</span><span>Est. 2026</span></span></div></div>
+<div class="pieza bloque-logo" id="logo-cobalto"><div class="lc-apilado"><span class="wm"><span class="tallo"></span>llescas</span><span class="rc"><span>Run Club</span><span>Est. 2026</span></span></div></div>
 <div class="pieza simbolo" id="simbolo-tinta" style="color:var(--tinta)"><span class="wm"><span class="tallo"></span></span></div>
 <div class="pieza simbolo" id="simbolo-papel" style="color:var(--papel)"><span class="wm"><span class="tallo"></span></span></div>
 
@@ -223,7 +228,7 @@ body.todas .pieza { display: block; margin: 40px; outline: 1px dashed #bbb; }
 <div class="pieza post grano" id="post-1">
   <svg class="pista-fondo" viewBox="0 0 1000 560"><rect x="20" y="20" width="960" height="520" rx="260"/><rect x="60" y="60" width="880" height="440" rx="220"/><rect x="100" y="100" width="800" height="360" rx="180"/><rect x="140" y="140" width="720" height="280" rx="140"/><rect class="punto-vuelta" x="20" y="20" width="960" height="520" rx="260" pathLength="100"/></svg>
   <div class="fila-datos" style="top:70px;color:var(--gris)"><span>40.12°N 3.85°W</span><span>Est. 2026</span><span style="color:var(--tinta)">Nº 01</span></div>
-  <div class="titulo"><div class="lc-apilado"><span class="wm"><span class="tallo"></span>llescas</span><span class="wm-rc">run club</span></div></div>
+  <div class="titulo"><span class="negra">Illescas</span><span class="fina">Run Club</span></div>
   <div class="pie"><p>Corremos juntos por Illescas. Todos los ritmos, nadie se queda atrás</p><span class="pastilla">Muy pronto</span></div>
 </div>
 
