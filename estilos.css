@@ -81,11 +81,7 @@ section { padding: clamp(5rem, 10vw, 9rem) var(--margen); }
 .wm .tallo { position: relative; display: inline-block; width: .2em; height: .6em; background: currentColor; margin-right: .07em; }
 .wm .tallo::after { content: ""; position: absolute; left: 50%; bottom: calc(100% + .08em); width: .27em; height: .27em; border-radius: 50%; background: var(--cobalto); transform: translateX(-50%); }
 
-.marca { align-items: baseline; gap: .7rem; line-height: 1; }
 .marca .wm { font-size: 1.6rem; line-height: 1; }
-
-.pie-marca { display: inline-flex; align-items: baseline; gap: .6rem; }
-.pie-marca .wm { font-size: 1.25rem; line-height: 1; }
 
 .marca-texto,
 .cabecera nav a {
@@ -513,8 +509,7 @@ section { padding: clamp(5rem, 10vw, 9rem) var(--margen); }
 
 /* móvil */
 @media (max-width: 820px) {
-  .cabecera nav a:not(.nav-boton) { display: none; }
-  .marca-texto { display: none; }
+  .cabecera nav a:not(.nav-boton), .marca-texto { display: none; }
   .datos-portada > span:nth-child(2) { display: none; }
   .portada-pie { flex-direction: column; align-items: flex-start; }
   .titulo-seccion { grid-template-columns: 1fr; }
