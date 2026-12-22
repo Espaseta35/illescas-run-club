@@ -164,14 +164,13 @@ section { padding: clamp(5rem, 10vw, 9rem) var(--margen); }
 
 .portada h1 {
   position: relative;
-  font-size: clamp(3rem, 16.5vw, 17rem);
-  line-height: .92;
-  text-transform: none;
+  font-size: clamp(2.6rem, 13vw, 14rem);
+  font-variation-settings: "wdth" 150;
+  letter-spacing: -.05em;
 }
 
-.portada h1 .wm, .portada h1 .wm-rc { display: block; }
-.portada h1 .wm { padding-top: .3em; }
-.portada h1 .wm-rc { margin-top: -.04em; }
+.linea { display: block; }
+.portada h1 .fina { letter-spacing: -.03em; }
 
 .portada-pie {
   position: relative;
