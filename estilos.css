@@ -160,6 +160,10 @@ section { padding: clamp(5rem, 10vw, 9rem) var(--margen); }
 
 .portada h1 {
   position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  align-self: flex-start;
   font-size: clamp(2.6rem, 13vw, 14rem);
   font-variation-settings: "wdth" 150;
   letter-spacing: -.05em;
