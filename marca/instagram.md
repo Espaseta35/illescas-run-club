@@ -2,7 +2,7 @@
 
 ## Perfil
 
-- Usuario: @illescasrunclub (alternativas: @illescas.runclub, @illescasrc)
+- Usuario: @illescasrunclub
 - Nombre: Illescas Run Club · Running
 - Foto de perfil: perfil.png (la i). Alternativa con todo el texto: logo-cuadrado-hueso.png o logo-cuadrado-cobalto.png
 - Tipo de cuenta: profesional, categoría «Club deportivo» (o «Comunidad» si no sale)
