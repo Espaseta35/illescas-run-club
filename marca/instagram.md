@@ -40,7 +40,7 @@ Todo está en para-subir/, numerado en el orden de publicación. Mejor publicar 
 
 | Día | Post | Historia del mismo día |
 |-----|------|------------------------|
-| Dom 27-dic | 01 Presentación | Comparte el post |
+| Dom 27-dic | 01 Presentación + reel 01b (vídeo, 15 s) | Comparte el reel |
 | Mar 29-dic | 02 Quedadas | |
 | Jue 31-dic | 03 Manifiesto | ¿Qué día te viene mejor? (encuesta) |
 | Vie 1-ene | 04 Este año no corres solo | Comparte el post |
@@ -53,6 +53,10 @@ Todo está en para-subir/, numerado en el orden de publicación. Mejor publicar 
 09, 10 y la cuenta atrás esperan a que haya fecha y punto de salida.
 
 ### Textos
+
+01b · Reel de presentación (01b-27dic-reel-presentacion.mp4, portada 01b-27dic-reel-portada.jpg)
+¿Corres solo por Illescas? Nace Illescas Run Club: martes, jueves y domingo, gratis, todos los ritmos y café al final. Empezamos en enero. Comparte esto con quien corre solo 🏃
+Al subirlo: añade un audio en tendencia desde Instagram (el vídeo va sin música), ubicación Illescas y activa «Mostrar también en el feed».
 
 01 · Presentación
 Nace Illescas Run Club, un club para correr juntos por Illescas. Da igual si empiezas de cero o vienes a por marca. Síguenos para enterarte de la primera quedada
