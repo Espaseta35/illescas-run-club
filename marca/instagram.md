@@ -6,7 +6,7 @@
 - Nombre: Illescas Run Club · Running
 - Foto de perfil: perfil.png (la i). Alternativa con todo el texto: logo-cuadrado-hueso.png o logo-cuadrado-cobalto.png
 - Tipo de cuenta: profesional, categoría «Club deportivo» (o «Comunidad» si no sale)
-- Enlace: https://espaseta35.github.io/illescas-run-club/
+- Enlace: https://illescasrunclub.com
 - Botón de contacto: ninguno hasta tener el correo del club
 
 ## Logos
