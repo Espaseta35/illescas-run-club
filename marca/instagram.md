@@ -40,9 +40,11 @@ Todo está en para-subir/, numerado en el orden de publicación. Mejor publicar 
 
 | Día | Post | Historia del mismo día |
 |-----|------|------------------------|
-| Dom 27-dic | 01 Presentación + reel 01b (vídeo, 15 s) | Comparte el reel |
+| Vie 25-dic | Nada: preparar el perfil (foto, nombre, bio, enlace, cuenta profesional) | |
+| Sáb 26-dic | 01 Presentación y 03 Manifiesto, los dos fijados | Subir las portadas de destacadas como historias y guardarlas |
+| Dom 27-dic, 20:00 | Reel 01b (vídeo, 15 s) con audio en tendencia | Comparte el reel |
 | Mar 29-dic | 02 Quedadas | |
-| Jue 31-dic | 03 Manifiesto | ¿Qué día te viene mejor? (encuesta) |
+| Jue 31-dic | | ¿Qué día te viene mejor? (encuesta) |
 | Vie 1-ene | 04 Este año no corres solo | Comparte el post |
 | Dom 3-ene | 05 Propósitos de enero | ¿Desde dónde salimos? (caja de preguntas) |
 | Mar 5-ene | 06 Carrusel «Tu primera quedada» (5 imágenes) | |
