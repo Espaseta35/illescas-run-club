@@ -34,24 +34,66 @@ Ven a correr ↓
 | Café     | dest-cafe.png      |
 | Info     | dest-info.png      |
 
-## Primeros posts
+## Calendario de arranque (diciembre 2026 – enero 2027)
 
-Publicar en este orden (el último queda arriba a la izquierda):
+Todo está en para-subir/, numerado en el orden de publicación. Mejor publicar entre las 19:00 y las 21:00.
 
-1. post-4.png
-   Domingo a las 9:00, tirada larga a ritmo de charla y café al terminar. Muy pronto os contamos desde dónde salimos
+| Día | Post | Historia del mismo día |
+|-----|------|------------------------|
+| Dom 27-dic | 01 Presentación | Comparte el post |
+| Mar 29-dic | 02 Quedadas | |
+| Jue 31-dic | 03 Manifiesto | ¿Qué día te viene mejor? (encuesta) |
+| Vie 1-ene | 04 Este año no corres solo | Comparte el post |
+| Dom 3-ene | 05 Propósitos de enero | ¿Desde dónde salimos? (caja de preguntas) |
+| Mar 5-ene | 06 Carrusel «Tu primera quedada» (5 imágenes) | |
+| Jue 7-ene | 07 Corre de noche | |
+| Dom 10-ene | 08 156 quedadas | |
+| Semana de la primera quedada | 09 ¿Corres el domingo? y 10 Etiqueta a quien te debe una tirada | Cuenta atrás + Esta semana |
 
-2. post-3.png
-   Así funciona el club: sin cuotas, sin inscripciones y sin dejar a nadie atrás
+09, 10 y la cuenta atrás esperan a que haya fecha y punto de salida.
 
-3. post-2.png
-   Tres quedadas a la semana: martes rodaje suave, jueves series y domingo tirada larga. ¿Cuál es la tuya?
+### Textos
 
-4. post-1.png
-   Nace Illescas Run Club, un club para correr juntos por Illescas. Da igual si empiezas de cero o vienes a por marca. Síguenos para enterarte de la primera quedada
+01 · Presentación
+Nace Illescas Run Club, un club para correr juntos por Illescas. Da igual si empiezas de cero o vienes a por marca. Síguenos para enterarte de la primera quedada
+
+02 · Quedadas
+Tres quedadas a la semana: martes rodaje suave, jueves series y domingo tirada larga. ¿Cuál es la tuya?
+
+03 · Manifiesto
+Así funciona el club: sin cuotas, sin inscripciones y sin dejar a nadie atrás
+
+04 · Este año no corres solo
+Feliz 2027. Si este año te habías propuesto correr, ya tienes con quién. Martes, jueves y domingo, a tu ritmo
+
+05 · Propósitos de enero
+Empezar, tu primer 10K, bajar marca o tu primera media. Cuéntanos el tuyo en comentarios y lo cumplimos juntos
+
+06 · Carrusel
+¿Nunca has corrido en grupo? Desliza: así es tu primera quedada con nosotros. Guárdalo para cuando vengas
+
+07 · Corre de noche
+En enero a las 19:30 ya es de noche. Luz, capas finas, agua y nunca solo. Guárdalo y compártelo con quien sale a correr de noche
+
+08 · 156 quedadas
+52 martes, 52 jueves y 52 domingos. 156 oportunidades de salir a correr con gente este año. ¿A cuántas vienes?
+
+09 · ¿Corres el domingo?
+Domingo a las 9:00, tirada larga a ritmo de charla y café al terminar. Salimos desde [punto de salida]
+
+10 · Etiqueta
+Etiqueta a quien te debe una tirada. Este domingo no hay excusa
 
 Hashtags (al final o en el primer comentario):
 #illescas #illescasrunclub #runclub #correr #running #runningtoledo #toledo
+
+### Historias con stickers
+
+- ¿Qué día te viene mejor?: sticker de encuesta en el hueco de la flecha, opciones Martes, Jueves, Domingo
+- ¿Desde dónde salimos?: sticker de preguntas. Las respuestas sirven para elegir el punto de salida y las rutas
+- Primera quedada: sticker de cuenta atrás con la fecha, para que la gente active el aviso
+
+Comparte en historias cada post el día que sale, y responde todos los comentarios la primera hora.
 
 ## Historia semanal
 

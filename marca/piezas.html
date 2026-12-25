@@ -191,6 +191,88 @@ body.todas .pieza { display: block; margin: 40px; outline: 1px dashed #bbb; }
 .lc-apilado .rc { display: flex; justify-content: space-between; align-self: stretch; margin-top: .1em; font-family: var(--mono); font-weight: 400; font-size: .177em; text-transform: uppercase; letter-spacing: .04em; line-height: 1.2; }
 .lc-apilado .rc span:last-child { color: var(--cobalto); }
 #logo-cobalto .rc span:last-child, #logo-cuadrado-cobalto .rc span:last-child { color: var(--papel); opacity: .75; }
+
+/* ---------- enero 2027 ---------- */
+.fondo-hueso { background: var(--hueso); color: var(--tinta); }
+.fondo-tinta { background: var(--tinta); color: var(--papel); }
+.fondo-cobalto { background: var(--cobalto); color: var(--papel); }
+.fondo-tinta .fila-datos, .fondo-cobalto .fila-datos { color: rgba(251,250,247,.6); }
+.fondo-hueso .fila-datos { color: var(--gris); }
+.gran-titulo { text-transform: uppercase; line-height: .86; letter-spacing: -.045em; font-variation-settings: "wdth" 150; }
+.gran-titulo span { display: block; }
+.gran-titulo .fina { letter-spacing: -.025em; }
+.texto-mono { font-family: var(--mono); font-size: 28px; line-height: 1.45; text-transform: uppercase; }
+.fondo-hueso .texto-mono { color: var(--gris); }
+.fondo-tinta .texto-mono, .fondo-cobalto .texto-mono { color: rgba(251,250,247,.72); }
+.logo-pie { position: absolute; left: 70px; bottom: 80px; font-size: 64px; }
+.fondo-cobalto .wm .tallo::after { background: var(--papel); }
+
+/* año nuevo */
+#e-anio .cifra { position: absolute; left: 56px; top: 170px; font-size: 300px; line-height: .8; letter-spacing: -.06em; font-variation-settings: "wdth" 150; }
+#e-anio .cifra .fina { font-weight: 100; }
+#e-anio .cifra .negra { color: var(--cobalto); }
+#e-anio .gran-titulo { position: absolute; left: 70px; top: 570px; font-size: 110px; }
+#e-anio .texto-mono { position: absolute; right: 70px; bottom: 84px; text-align: right; max-width: 15em; }
+
+/* 156 */
+#e-156 .cifra { position: absolute; left: 0; right: 0; top: 270px; text-align: center; font-weight: 900; font-variation-settings: "wdth" 150; font-size: 350px; line-height: .8; letter-spacing: -.06em; }
+#e-156 .gran-titulo { position: absolute; left: 0; right: 0; top: 700px; text-align: center; font-size: 96px; }
+#e-156 .dias { position: absolute; left: 70px; right: 70px; bottom: 200px; display: flex; justify-content: space-between; border-top: 2px solid rgba(251,250,247,.3); padding-top: 34px; }
+#e-156 .dias div { text-align: center; flex: 1; }
+#e-156 .dias b { display: block; font-weight: 900; font-size: 92px; letter-spacing: -.04em; font-variation-settings: "wdth" 130; line-height: 1; }
+#e-156 .dias span { font-family: var(--mono); font-size: 24px; text-transform: uppercase; opacity: .75; }
+
+/* carrusel */
+.paso .numero { position: absolute; left: 50px; top: 150px; font-weight: 100; font-variation-settings: "wdth" 150; font-size: 330px; line-height: .8; letter-spacing: -.06em; color: var(--cobalto); }
+.paso .gran-titulo { position: absolute; left: 64px; top: 520px; font-size: 118px; }
+.paso .texto-mono { position: absolute; left: 70px; right: 70px; top: 880px; max-width: 26em; }
+.paso .logo-pie { font-size: 56px; }
+#c-1 .gran-titulo { position: absolute; left: 64px; top: 300px; font-size: 124px; }
+#c-1 .texto-mono { position: absolute; left: 70px; top: 700px; max-width: 18em; }
+#c-1 .abajo { position: absolute; left: 70px; right: 70px; bottom: 90px; display: flex; justify-content: space-between; align-items: center; }
+#c-1 .abajo .wm { font-size: 64px; }
+#c-3 .barras { position: absolute; left: 70px; right: 70px; top: 760px; display: grid; gap: 22px; }
+#c-3 .barra { display: grid; grid-template-columns: 150px 270px 1fr; padding-bottom: 26px; border-bottom: 2px solid rgba(17,17,16,.12); align-items: center; gap: 24px; }
+#c-3 .barra .g { font-family: var(--mono); font-size: 26px; text-transform: uppercase; color: var(--gris); }
+#c-3 .barra .r { font-weight: 900; font-variation-settings: "wdth" 120; font-size: 84px; letter-spacing: -.04em; line-height: 1; }
+#c-3 .barra .r small { font-family: var(--mono); font-weight: 400; font-size: 20px; letter-spacing: 0; color: var(--gris); margin-left: 4px; }
+#c-3 .barra .d { font-family: var(--mono); font-size: 24px; text-transform: uppercase; color: var(--gris); line-height: 1.35; }
+#c-3 .paso-titulo { top: 480px; }
+#c-5 .numero { color: rgba(251,250,247,.55); }
+
+/* propósitos */
+#e-propositos .gran-titulo { position: absolute; left: 64px; top: 160px; font-size: 92px; }
+#e-propositos ul { position: absolute; left: 70px; right: 70px; top: 470px; list-style: none; }
+#e-propositos li { display: flex; align-items: center; gap: 34px; padding: 30px 0; border-bottom: 2px solid rgba(17,17,16,.12); font-weight: 300; font-variation-settings: "wdth" 120; font-size: 58px; text-transform: uppercase; letter-spacing: -.02em; line-height: 1; }
+#e-propositos li i { flex: none; width: 58px; height: 58px; border: 4px solid var(--tinta); border-radius: 10px; position: relative; }
+#e-propositos li.hecho { font-weight: 900; color: var(--cobalto); }
+#e-propositos li.hecho i { background: var(--cobalto); border-color: var(--cobalto); }
+#e-propositos li.hecho i::after { content: ""; position: absolute; left: 15px; top: 5px; width: 14px; height: 28px; border: solid var(--papel); border-width: 0 7px 7px 0; transform: rotate(45deg); }
+#e-propositos .texto-mono { position: absolute; left: 70px; bottom: 90px; }
+
+/* de noche */
+#e-noche .gran-titulo { position: absolute; left: 64px; top: 150px; font-size: 122px; }
+#e-noche .rejilla { position: absolute; left: 70px; right: 70px; top: 560px; display: grid; grid-template-columns: 1fr 1fr; gap: 0; border-top: 2px solid rgba(251,250,247,.18); }
+#e-noche .rejilla div { padding: 44px 30px 44px 0; border-bottom: 2px solid rgba(251,250,247,.18); }
+#e-noche .rejilla div:nth-child(odd) { border-right: 2px solid rgba(251,250,247,.18); }
+#e-noche .rejilla div:nth-child(even) { padding-left: 40px; }
+#e-noche .rejilla span { font-family: var(--mono); font-size: 22px; color: var(--cobalto); filter: brightness(1.6); }
+#e-noche .rejilla b { display: block; margin-top: 14px; font-weight: 900; font-variation-settings: "wdth" 125; font-size: 60px; text-transform: uppercase; letter-spacing: -.035em; line-height: .95; }
+#e-noche .rejilla p { margin-top: 14px; font-family: var(--mono); font-size: 21px; text-transform: uppercase; color: rgba(251,250,247,.6); line-height: 1.4; }
+#e-noche .reflejo { position: absolute; right: -120px; top: 120px; width: 420px; height: 420px; border-radius: 50%; background: radial-gradient(circle, rgba(31,59,255,.55), transparent 65%); }
+
+/* etiqueta */
+#e-etiqueta.activa { display: flex; align-items: center; justify-content: center; }
+#e-etiqueta .gran-titulo { text-align: center; font-size: 116px; }
+#e-etiqueta .texto-mono { position: absolute; left: 0; right: 0; bottom: 100px; text-align: center; }
+
+/* historias */
+.hist .gran-titulo { position: absolute; left: 80px; right: 80px; top: 300px; font-size: 118px; }
+.hist .texto-mono { position: absolute; left: 80px; right: 80px; top: 600px; font-size: 30px; }
+.hist .hueco { display: none; position: absolute; left: 140px; right: 140px; top: 860px; height: 520px; border-radius: 40px; border: 3px dashed currentColor; opacity: .18; }
+.hist .flecha { position: absolute; left: 0; right: 0; top: 780px; text-align: center; font-family: var(--mono); font-size: 40px; opacity: .6; }
+.hist .abajo { position: absolute; left: 80px; right: 80px; bottom: 380px; display: flex; justify-content: center; }
+.hist .abajo .wm { font-size: 70px; }
 </style>
 </head>
 <body>
@@ -261,6 +343,114 @@ body.todas .pieza { display: block; margin: 40px; outline: 1px dashed #bbb; }
   <div class="arriba"><h2><span class="negra">Esta</span> <span class="fina">semana</span></h2></div>
   <div class="dorsal gran azul"><div class="banda"><span class="wm"><span class="tallo"></span>llescas</span><span>Nº 03</span></div><div class="cuerpo"><p class="dia">Domingo</p><p class="hora">09:00</p><p class="sesion">Tirada larga</p><p class="dist">8–12 km · y café</p></div><div class="chip"></div><i class="agujero a1"></i><i class="agujero a2"></i><i class="agujero a3"></i><i class="agujero a4"></i></div>
   <p class="abajo">Todos los ritmos, nadie se queda atrás</p>
+</div>
+
+<!-- ===== ENERO 2027 ===== -->
+<div class="pieza post grano fondo-hueso" id="e-anio">
+  <div class="fila-datos" style="top:70px"><span>Enero 2027</span><span style="color:var(--tinta)">Illescas Run Club</span></div>
+  <div class="cifra"><span class="fina">20</span><span class="negra">27</span></div>
+  <h2 class="gran-titulo"><span class="negra">Este año</span><span class="fina">no corres</span><span class="negra">solo</span></h2>
+  <p class="texto-mono">Martes, jueves y domingo. Todos los ritmos</p>
+  <span class="wm logo-pie"><span class="tallo"></span>llescas</span>
+</div>
+
+<div class="pieza post grano grano-claro fondo-cobalto" id="e-156">
+  <div class="fila-datos" style="top:70px"><span>2027</span><span>Illescas Run Club</span></div>
+  <div class="cifra">156</div>
+  <h2 class="gran-titulo"><span class="fina">quedadas</span><span class="negra">este año</span></h2>
+  <div class="dias"><div><b>52</b><span>Martes</span></div><div><b>52</b><span>Jueves</span></div><div><b>52</b><span>Domingos</span></div></div>
+</div>
+
+<div class="pieza post grano grano-claro fondo-tinta" id="c-1">
+  <div class="fila-datos" style="top:70px"><span>Cómo funciona</span><span>1/5</span></div>
+  <h2 class="gran-titulo"><span class="negra">Tu primera</span><span class="fina">quedada</span></h2>
+  <p class="texto-mono">Todo lo que tienes que saber antes de venir, en cuatro pasos</p>
+  <div class="abajo"><span class="wm"><span class="tallo"></span>llescas</span><span class="pastilla azul">Desliza →</span></div>
+</div>
+<div class="pieza post grano fondo-hueso paso" id="c-2">
+  <div class="fila-datos" style="top:70px"><span>Cómo funciona</span><span>2/5</span></div>
+  <div class="numero">01</div>
+  <h2 class="gran-titulo"><span class="negra">Ven</span><span class="fina">tal cual</span></h2>
+  <p class="texto-mono">Zapatillas, agua y ganas. No hace falta apuntarse ni pagar nada. Llega diez minutos antes y saluda</p>
+  <span class="wm logo-pie"><span class="tallo"></span>llescas</span>
+</div>
+<div class="pieza post grano fondo-hueso paso" id="c-3">
+  <div class="fila-datos" style="top:70px"><span>Cómo funciona</span><span>3/5</span></div>
+  <div class="numero">02</div>
+  <h2 class="gran-titulo" style="top:460px"><span class="negra">Elige</span><span class="fina">tu grupo</span></h2>
+  <div class="barras">
+    <div class="barra"><span class="g">Grupo A</span><span class="r">6:30<small>/km</small></span><span class="d">Para empezar o volver</span></div>
+    <div class="barra"><span class="g">Grupo B</span><span class="r">5:30<small>/km</small></span><span class="d">Ya corres a menudo</span></div>
+    <div class="barra"><span class="g">Grupo C</span><span class="r" style="color:var(--cobalto)">4:45<small>/km</small></span><span class="d">Vienes a apretar</span></div>
+  </div>
+  <span class="wm logo-pie"><span class="tallo"></span>llescas</span>
+</div>
+<div class="pieza post grano fondo-hueso paso" id="c-4">
+  <div class="fila-datos" style="top:70px"><span>Cómo funciona</span><span>4/5</span></div>
+  <div class="numero">03</div>
+  <h2 class="gran-titulo"><span class="negra">Nadie</span><span class="fina">se queda</span><span class="negra">atrás</span></h2>
+  <p class="texto-mono" style="top:960px">Cada grupo va al ritmo del que más le cuesta. Salimos juntos y volvemos juntos</p>
+  <span class="wm logo-pie"><span class="tallo"></span>llescas</span>
+</div>
+<div class="pieza post grano grano-claro fondo-cobalto paso" id="c-5">
+  <div class="fila-datos" style="top:70px"><span>Cómo funciona</span><span>5/5</span></div>
+  <div class="numero">04</div>
+  <h2 class="gran-titulo"><span class="fina">Y el domingo</span><span class="negra">café</span></h2>
+  <p class="texto-mono">La tirada larga acaba en la barra. Ahí es donde de verdad se hace el club</p>
+  <span class="wm logo-pie"><span class="tallo"></span>llescas</span>
+</div>
+
+<div class="pieza post grano fondo-hueso" id="e-propositos">
+  <div class="fila-datos" style="top:70px"><span>2027</span><span style="color:var(--tinta)">Illescas Run Club</span></div>
+  <h2 class="gran-titulo"><span class="negra">Propósitos</span><span class="fina">de enero</span></h2>
+  <ul>
+    <li><i></i>Empezar a correr</li>
+    <li><i></i>Mi primer 10K</li>
+    <li><i></i>Bajar de 25 en el 5K</li>
+    <li><i></i>Mi primera media</li>
+    <li class="hecho"><i></i>No correr solo</li>
+  </ul>
+  <p class="texto-mono">¿Cuál es el tuyo?</p>
+</div>
+
+<div class="pieza post grano grano-claro fondo-tinta" id="e-noche">
+  <div class="reflejo"></div>
+  <div class="fila-datos" style="top:70px"><span>Enero · 19:30</span><span>Illescas Run Club</span></div>
+  <h2 class="gran-titulo"><span class="negra">Corre</span><span class="fina">de noche</span></h2>
+  <div class="rejilla">
+    <div><span>01</span><b>Luz</b><p>Frontal o chaleco que se vea de lejos</p></div>
+    <div><span>02</span><b>Capas</b><p>Finas. Al kilómetro dos sobra el abrigo</p></div>
+    <div><span>03</span><b>Agua</b><p>También en invierno</p></div>
+    <div><span>04</span><b>Grupo</b><p>De noche, siempre acompañado</p></div>
+  </div>
+</div>
+
+<div class="pieza post grano grano-claro fondo-cobalto" id="e-etiqueta">
+  <div class="fila-datos" style="top:70px"><span>Illescas Run Club</span><span>2027</span></div>
+  <h2 class="gran-titulo"><span class="fina">Etiqueta</span><span class="negra">a quien</span><span class="fina">te debe</span><span class="negra">una tirada</span></h2>
+  <p class="texto-mono">Este domingo no hay excusa</p>
+</div>
+
+<div class="pieza historia hist grano fondo-hueso" id="h-salida">
+  <h2 class="gran-titulo"><span class="negra">¿Desde dónde</span><span class="fina">salimos?</span></h2>
+  <p class="texto-mono" style="top:680px">Estamos eligiendo el punto de salida. Dinos tu sitio favorito para correr en Illescas</p>
+  <div class="flecha" style="top:860px">↓</div>
+  <div class="hueco"></div>
+  <div class="abajo"><span class="wm"><span class="tallo"></span>llescas</span></div>
+</div>
+<div class="pieza historia hist grano grano-claro fondo-tinta" id="h-dia">
+  <h2 class="gran-titulo"><span class="negra">¿Qué día</span><span class="fina">te viene</span><span class="fina">mejor?</span></h2>
+  <p class="texto-mono" style="top:740px">Martes, jueves o domingo</p>
+  <div class="flecha" style="top:840px">↓</div>
+  <div class="hueco" style="top:920px;height:460px"></div>
+  <div class="abajo"><span class="wm"><span class="tallo"></span>llescas</span></div>
+</div>
+<div class="pieza historia hist grano grano-claro fondo-cobalto" id="h-cuenta">
+  <h2 class="gran-titulo"><span class="fina">Primera</span><span class="negra">quedada</span></h2>
+  <p class="texto-mono">Activa el aviso y no te la pierdas</p>
+  <div class="flecha">↓</div>
+  <div class="hueco"></div>
+  <div class="abajo"><span class="wm"><span class="tallo"></span>llescas</span></div>
 </div>
 
 <script>
