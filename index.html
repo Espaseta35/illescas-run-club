@@ -31,6 +31,7 @@
     <nav>
       <a href="#quedadas">Quedadas</a>
       <a href="#ritmos">Ritmos</a>
+      <a href="#primera-vez">Primera vez</a>
       <a href="#unete" class="nav-boton">Únete</a>
     </nav>
   </header>
@@ -58,7 +59,10 @@
       </h1>
 
       <div class="portada-pie">
-        <p>Club de running gratis en Illescas. Todos los ritmos, nadie se queda atrás</p>
+        <div class="portada-texto">
+          <p class="horario" aria-label="Horario de las quedadas"><span class="horario-estado" id="proxima">Empezamos en enero</span><span class="corte" aria-hidden="true"></span><span>Mar 19:30</span><span>Jue 19:30</span><span>Dom 09:00</span></p>
+          <p>Club de running gratis en Illescas. Todos los ritmos, nadie se queda atrás</p>
+        </div>
         <a class="boton" href="#quedadas">Ver quedadas <span aria-hidden="true">→</span></a>
       </div>
     </section>
@@ -142,6 +146,78 @@
       </div>
     </section>
 
+    <section id="primera-vez" class="primera-vez">
+      <div class="titulo-seccion">
+        <span class="num">03</span>
+        <h2>Tu primera <span class="fina">vez</span></h2>
+        <p class="subtitulo">Así es el primer día, paso a paso</p>
+      </div>
+
+      <ol class="pasos">
+        <li class="paso">
+          <span class="paso-num" aria-hidden="true">01</span>
+          <h3>Llega 10 minutos antes</h3>
+          <p>Busca al grupo en el punto de salida y di que es tu primera vez. Te presentamos a la gente de tu ritmo</p>
+        </li>
+        <li class="paso">
+          <span class="paso-num" aria-hidden="true">02</span>
+          <h3>Elige tu grupo</h3>
+          <p>A, B o C según tu ritmo. Si dudas, empieza por el más tranquilo: siempre puedes cambiar</p>
+        </li>
+        <li class="paso">
+          <span class="paso-num" aria-hidden="true">03</span>
+          <h3>Corremos juntos</h3>
+          <p>Cada grupo va al ritmo de quien más le cuesta. Salimos juntos y volvemos juntos</p>
+        </li>
+        <li class="paso">
+          <span class="paso-num" aria-hidden="true">04</span>
+          <h3>Café al final</h3>
+          <p>El domingo la tirada acaba en la barra. Ahí es donde de verdad se hace el club</p>
+        </li>
+      </ol>
+
+      <div class="faq">
+        <div class="faq-intro">
+          <h3>Preguntas</h3>
+          <p>¿Otra duda? Escríbenos por <a href="https://www.instagram.com/illescasrunclub/" target="_blank" rel="noopener">Instagram</a></p>
+        </div>
+        <div class="faq-lista">
+          <details>
+            <summary>¿Tengo que estar en forma?</summary>
+            <p>No. El grupo A va a ritmo de charla y siempre al paso de quien más le cuesta. Si empiezas de cero, también es tu sitio</p>
+          </details>
+          <details>
+            <summary>¿Y si soy el más lento?</summary>
+            <p>No pasa nada. Ningún grupo deja a nadie atrás</p>
+          </details>
+          <details>
+            <summary>¿Cuesta algo?</summary>
+            <p>No. Sin cuotas ni inscripciones. Lo único que pagas es tu café</p>
+          </details>
+          <details>
+            <summary>¿Hay que apuntarse?</summary>
+            <p>No. Mira el día y la hora y ven. Los avisos salen en Instagram</p>
+          </details>
+          <details>
+            <summary>¿Qué me llevo?</summary>
+            <p>Zapatillas de correr, ropa cómoda y agua. Martes y jueves es de noche: lleva frontal o algo reflectante</p>
+          </details>
+          <details>
+            <summary>¿Puedo traer a alguien?</summary>
+            <p>Claro. Correr acompañado es justo de lo que va esto</p>
+          </details>
+          <details>
+            <summary>¿Desde dónde salís?</summary>
+            <p>Lo estamos eligiendo. Lo anunciaremos en Instagram antes de la primera quedada</p>
+          </details>
+          <details>
+            <summary>¿Cuándo empezáis?</summary>
+            <p>En enero de 2027. La fecha de la primera quedada saldrá en Instagram</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
     <section class="manifiesto">
       <p>
         <b>Sin cuotas</b> ni inscripciones, salimos juntos, <b>volvemos juntos</b>
@@ -150,7 +226,7 @@
     </section>
 
     <section id="unete" class="unete">
-      <p class="num">03</p>
+      <p class="num">04</p>
       <h2>¿Corres<br><span class="fina">el</span> domingo?</h2>
       <a class="boton boton-grande" href="https://www.instagram.com/illescasrunclub/" target="_blank" rel="noopener">Síguenos en Instagram <span aria-hidden="true">→</span></a>
       <p class="unete-nota">La primera quedada se anuncia allí</p>
@@ -175,11 +251,44 @@
       crono.textContent = dos(Math.floor(s / 3600)) + ':' + dos(Math.floor(s / 60) % 60) + ':' + dos(s % 60);
     }, 1000);
 
+    // próxima quedada: cuando esté decidida, pon aquí la fecha de la primera ('AAAA-MM-DD')
+    const PRIMERA_QUEDADA = null;
+    const SESIONES = [{ dia: 2, h: 19, m: 30 }, { dia: 4, h: 19, m: 30 }, { dia: 0, h: 9, m: 0 }];
+    const DIAS = ['domingo', 'lunes', 'martes', 'miércoles', 'jueves', 'viernes', 'sábado'];
+    const MESES = ['ene', 'feb', 'mar', 'abr', 'may', 'jun', 'jul', 'ago', 'sep', 'oct', 'nov', 'dic'];
+    const hora = t => dos(t.getHours()) + ':' + dos(t.getMinutes());
+    function siguienteSesion(desde) {
+      for (let d = 0; d < 8; d++) {
+        const dia = new Date(desde.getFullYear(), desde.getMonth(), desde.getDate() + d);
+        const opciones = SESIONES.filter(s => s.dia === dia.getDay())
+          .map(s => new Date(dia.getFullYear(), dia.getMonth(), dia.getDate(), s.h, s.m))
+          .filter(t => t > desde).sort((a, b) => a - b);
+        if (opciones.length) return opciones[0];
+      }
+      return null;
+    }
+    function textoProxima(ahora) {
+      if (!PRIMERA_QUEDADA) return null;
+      const [a, mes, d] = PRIMERA_QUEDADA.split('-').map(Number);
+      const primera = siguienteSesion(new Date(a, mes - 1, d, 0, 0));
+      if (!primera) return null;
+      if (ahora < primera) {
+        return 'Primera quedada · ' + DIAS[primera.getDay()].slice(0, 3) + ' ' + primera.getDate() + ' ' + MESES[primera.getMonth()] + ' · ' + hora(primera);
+      }
+      const t = siguienteSesion(ahora);
+      const hoy = new Date(ahora.getFullYear(), ahora.getMonth(), ahora.getDate());
+      const dif = Math.round((new Date(t.getFullYear(), t.getMonth(), t.getDate()) - hoy) / 86400000);
+      return 'Próxima · ' + (dif === 0 ? 'hoy' : dif === 1 ? 'mañana' : DIAS[t.getDay()]) + ' ' + hora(t);
+    }
+    const proxima = document.getElementById('proxima');
+    const texto = textoProxima(new Date());
+    if (texto) proxima.textContent = texto;
+
     // aparición al hacer scroll
     const io = new IntersectionObserver(es => es.forEach(e => {
       if (e.isIntersecting) { e.target.classList.add('visible'); io.unobserve(e.target); }
     }), { threshold: .15 });
-    document.querySelectorAll('.titulo-seccion, .dorsal, .grupo, .manifiesto p, .unete h2').forEach(el => {
+    document.querySelectorAll('.titulo-seccion, .dorsal, .grupo, .paso, .manifiesto p, .unete h2').forEach(el => {
       el.classList.add('revelar'); io.observe(el);
     });
   </script>
